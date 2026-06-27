@@ -2,6 +2,14 @@
 
 SwiftUI로 만든 iOS 미니게임 허브 앱. 홈 카드에서 게임을 골라 플레이한다.
 
+## 저장소
+- GitHub: https://github.com/acocoa7/MiniGame (기본 브랜치: `main`)
+
+```bash
+git clone https://github.com/acocoa7/MiniGame.git
+cd MiniGame
+```
+
 ## 게임
 **네모네모 로직 (노노그램/피크로스)** — 내장 퍼즐 220개(5×5~25×25)
 - 칠하기 / X 표시 / 지우기 (탭 + 드래그 연속 칠하기), 단서 자동 흐리게
@@ -64,4 +72,3 @@ xcrun simctl launch booted com.kong.minigame
 - 랜덤 퍼즐 생성, 이미지 → 퍼즐 변환
 - 실수 제한 모드, 색 네모(컬러 노노그램)
 - App Store 배포용 아이콘/스크린샷
-```
